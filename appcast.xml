@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>GliMic</title>
+        <item>
+            <title>0.1.2</title>
+            <pubDate>Sat, 05 Dec 2026 15:30:15 +0800</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- 錄音按鈕改為小圓形，旁邊可切換筆記／會議模式及語音引擎。
+- macOS 26 以上的模式和語音引擎選單採用液態玻璃。
+]]></description>
+            <enclosure url="https://github.com/kkylelu/GliMic-Downloads/releases/download/v0.1.0/GliMic-0.1.2.dmg" length="8121430" type="application/octet-stream" sparkle:edSignature="FkhUaFJHqL8EeNcby2Qesgl3y2R36tLI+tf3CUEpWTQlyXoeBUAECmofvU+yZu+HEaQ/kdQAXFud+HAhkrqbAQ=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: HcTZQx/vyeHjUSID5263sLtIW2jG17F8KBvrJkxsXlE5YSz/VhXa9au+HStsRb0CfopgTnbEld/1sDoCej4wBA==
+length: 1278
+-->
