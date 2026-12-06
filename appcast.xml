@@ -4,18 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>GliMic</title>
         <item>
-            <title>0.1.2</title>
-            <pubDate>Sat, 05 Dec 2026 15:30:15 +0800</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <title>0.1.3</title>
+            <pubDate>Sun, 06 Dec 2026 19:07:34 +0800</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- 錄音按鈕改為小圓形，旁邊可切換筆記／會議模式及語音引擎。
-- macOS 26 以上的模式和語音引擎選單採用液態玻璃。
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[適用於配備 Apple 晶片（M1 或更新）的 Mac，需 macOS 15.6 或更新版本。
+
+- 修正麥克風授權，首次設定筆記或會議模式時可直接請求所需權限。
+- 授權完成後可選擇在背景準備 WhisperKit。模型尚未就緒時可先錄音，就緒後開始轉錄後續音訊。
 ]]></description>
-            <enclosure url="https://github.com/kkylelu/GliMic-Downloads/releases/download/v0.1.0/GliMic-0.1.2.dmg" length="8121430" type="application/octet-stream" sparkle:edSignature="FkhUaFJHqL8EeNcby2Qesgl3y2R36tLI+tf3CUEpWTQlyXoeBUAECmofvU+yZu+HEaQ/kdQAXFud+HAhkrqbAQ=="></enclosure>
+            <enclosure url="https://github.com/kkylelu/GliMic-Downloads/releases/download/v0.1.3/GliMic-0.1.3.dmg" length="5067624" type="application/octet-stream" sparkle:edSignature="x1FMwTAdsuFbmxm6FFFzrCuJ2bY//1KfBs8xsKKRnaw85u4SwMaw/YiyYu4BCkB3j3s/pc0eJuk4Irv7KPwAAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HcTZQx/vyeHjUSID5263sLtIW2jG17F8KBvrJkxsXlE5YSz/VhXa9au+HStsRb0CfopgTnbEld/1sDoCej4wBA==
-length: 1278
+edSignature: NIZaKeTsM5MKoI1ifX11Y4HJHFJA+Y3NFocxTgFDCwrO3Scs8XhKIdr3iXDGCpBvwBNJE7X8bnWsq4ufAfWzAQ==
+length: 1513
 -->
